@@ -8,10 +8,9 @@ class Solution(object):
         count=0
         for i in range(1,len(nums)):
             if nums[i]<=num:
-                ele=num+1
-                count+=ele-nums[i]
-                nums[i]=ele
-                num=ele
+                count+=num+1-nums[i]
+                nums[i]=num+1
+                num=num+1
             else:
                 num=nums[i]
         return count
