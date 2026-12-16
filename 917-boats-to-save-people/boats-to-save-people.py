@@ -11,16 +11,14 @@ class Solution(object):
         j=n-1
         need=0
         while i<n and j>=i:
-            currwe=0
             if i==j:
-                currwe=people[i]
-            else:
-                currwe+=people[i]+people[j]
-            if currwe<=limit:
+               need+=1
+               i+=1
+            elif people[i]+people[j]<=limit:
                 need+=1
                 i+=1
                 j-=1
-            elif currwe>limit:
+            elif people[i]+people[j]>limit:
                 need+=1
                 j-=1
         return need
