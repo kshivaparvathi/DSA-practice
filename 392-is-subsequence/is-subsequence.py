@@ -15,6 +15,6 @@ class Solution(object):
                 j+=1
             else:
                 j+=1
-        return True if i==len(s) and j>=i else False
+        return True if i==len(s) else False
     
         
