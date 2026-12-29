@@ -5,13 +5,11 @@ class Solution(object):
         :type start: int
         :rtype: int
         """
-        nums=[]
+        xor=0
         for i in range(n):
             ele=start+(2*i)
-            nums.append(ele)
-        xor=0
-        for i in range(len(nums)):
-            xor^=nums[i]
+            xor^=ele
         return xor
+           
 
         
