@@ -8,8 +8,8 @@ class Solution(object):
         res=[]
         h1={}
         h2={}
-        s1=s1.split(" ")
-        s2=s2.split(" ")
+        s1=s1.split()
+        s2=s2.split()
         for i in range(len(s1)):
             h1[s1[i]]=h1.get(s1[i],0)+1
         for j in range(len(s2)):
