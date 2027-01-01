@@ -4,16 +4,15 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        i=0
         nums.sort()
         count=0
-        while i<len(nums):
+        n=len(nums)
+        for i in range(len(nums)):
             if nums[i]==0:
-                i+=1
-            else:
-                start=nums[i]
+                continue
+            elif i<n and nums[i]!=nums[i-1]:
                 count+=1
-                for j in range(i,len(nums)):
-                    nums[j]-=start
-                i+=1
+            elif i==0 and nums[i]!=0:
+                count+=1
         return count
+        
