@@ -5,8 +5,9 @@ class Solution(object):
         :type target: int
         :rtype: int
         """
-        count=0
-        for i in range(len(hours)):
+        n=len(hours)
+        hours.sort()
+        for i in range(n):
             if hours[i]>=target:
-                count+=1
-        return count
+                return n-i
+        return 0
